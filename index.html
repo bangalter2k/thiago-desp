@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiago Despachante - Documentação Veicular</title>
+  <meta name="description" content="Serviços especializados em documentação e regularização de veículos. Transferências, licenciamentos, vistorias e muito mais." />
+  <meta name="author" content="Tiago Despachante" />
+  <link rel="shortcut icon" href="logo.png">
+
+  <style>
+    :root {
+      --cor-primaria: #a11717; /* Vinho Profundo */
+      --cor-secundaria: #2C2C2C; /* Grafite Neutro */
+      --cor-accent: #C0392B; /* Vermelho Queimado */
+      --cor-texto-claro: #FFFFFF;
+      --cor-clara: #F4F4F4;
+      --cor-texto-escuro: #1F2937;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: sans-serif;
+      line-height: 1.6;
+      color: var(--cor-texto-escuro);
+      background-color: #ffffff;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    .header {
+      background-color: var(--cor-primaria);
+      color: var(--cor-texto-claro);
+      padding: 1rem 0;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--cor-texto-claro);
+      text-decoration: none;
+    }
+
+    .nav ul {
+      display: flex;
+      list-style: none;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .nav ul li a {
+      color: var(--cor-texto-claro);
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      transition: opacity 0.3s;
+    }
+
+    .nav ul li a:hover {
+      opacity: 0.8;
+      color: var(--cor-clara);
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: #a11717;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1DA851;
+    }
+
+    .hero {
+      background-color: var(--cor-primaria);
+      padding: 4rem 0;
+    }
+
+    .hero-content-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+      text-align: left;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text h1 {
+      font-size: 2.8rem;
+      color: var(--cor-texto-claro);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .hero-text p {
+      font-size: 1.25rem;
+      color: #E0E0E0;
+      margin-bottom: 2rem;
+    }
+
+    .btn-hero-cta {
+      display: inline-block;
+      background-color: #24b95b;
+            color:white;
+      padding: 1rem 2rem;
+      border-radius: 8px;
+      border: 3px white solid;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-hero-cta:hover {
+      background-color: #1a8140;
+            color:white;
+      transform: translateY(-2px);
+    }
+
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    section {
+      padding: 3rem 0;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--cor-primaria);
+      margin-bottom: 2.5rem;
+    }
+
+    #services .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background-color: #ffffff;
+      border: 1px solid #E5E7EB;
+      border-top: 5px solid var(--cor-accent);
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 0 0 1px var(--cor-accent);
+    }
+
+    .service-card h3 {
+      color: var(--cor-accent);
+      font-size: 1.15rem;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: var(--cor-texto-escuro);
+      margin-top: 0.5rem;
+    }
+
+    #about {
+      background-color: #a11717;
+    }
+
+    #about .about-content {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    #contact .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 30px;
+      text-align: center;
+    }
+
+    .contact-info h3 {
+      color: var(--cor-primaria);
+      margin-bottom: 0.5rem;
+      font-size: 1.25rem;
+    }
+
+    .contact-info a {
+      color: var(--cor-accent);
+      text-decoration: none;
+    }
+
+.footer {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-texto-claro);
+  padding: 2.5rem 0;
+  font-size: 20px;
+  border-top: 4px solid var(--cor-accent);
+  text-align: center;
+}
+
+.footer .footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer .footer-content p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+.footer .footer-content a {
+  color: var(--cor-accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer .footer-content a:hover {
+  text-decoration: underline;
+}
+
+
+    @media (max-width: 900px) {
+      .hero-content-wrapper {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-image {
+        order: 1;
+      }
+      .hero-text {
+        order: 2;
+        text-align: center;
+        margin-bottom: 0;
+      }
+      .hero-text h1 {
+        font-size: 2.2rem;
+      }
+      .header-content {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      .nav ul li {
+        margin-bottom: 5px;
+      }
+    }
+
+.botao-flutuante {
+  position: fixed;
+  bottom: 20px;
+  z-index: 1000;
+  background-color: white;
+  padding: 10px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.botao-flutuante img {
+  height: 32px;
+  width: 32px;
+}
+
+/* Posição individual de cada botão */
+.botao-flutuante.whatsapp {
+  left: 20px;
+  background-color: #25D366;
+}
+
+.botao-flutuante.instagram {
+  left: 80px;
+  background-color: #E1306C;
+}
+
+
+  </style>
+</head>
+<body>
+
+<header class="header" style="background-color: white;">
+  <div class="container" style="display: flex; flex-direction: column; align-items: center;">
+    <a href="https://api.whatsapp.com/send/?phone=5599999773644&text&type=phone_number&app_absent=0" class="logo" target="_blank" style="margin: 0; padding: 0;">
+      <img src="./Copilot_20251019_014200.png" alt="Logo Tiago Despachante"  style="height: 230px; margin: 0; padding: 0; display: block;">
+    </a>
+  </div>
+</header>
+
+
+
+  <section  class="hero">
+    <div class="container hero-content-wrapper">
+      <div class="hero-text">
+        <h1>Sua Documentação Veicular Sem Complicações.</h1>
+        <p>Serviços especializados em documentação e regularização de veículos. Rapidez, segurança e o melhor atendimento, facilitamos todos os processos de documentação e regularização do seu veículo, com agilidade, segurança e o melhor custo-benefício.
+
+</p>
+        <a href="https://api.whatsapp.com/send/?phone=5599999773644&text&type=phone_number&app_absent=0" class="btn-hero-cta" target="_blank">
+          Comece Agora Pelo WhatsApp
+        </a>
+      </div>
+      <div class="hero-image">
+        <img src="https://www-suporteonline.vercel.app/ipva-2.jpg" alt="Imagem ilustrativa de serviços veiculares">
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+  <h3 style="text-align: center;">Oferecemos uma ampla gama de serviços para atender todas as suas necessidades de documentação veicular</h3> <BR>
+      <div class="service-grid">
+        <div class="service-card">
+  <h3>🚗 Transferência de Propriedade</h3>
+  <p>Agilizamos todo o processo de mudança de nome e cidade para você não ter dor de cabeça.</p>
+</div>
+<div class="service-card">
+  <h3>📄 Licenciamento Anual (CRLV)</h3>
+  <p>Mantenha seu veículo regularizado. Pagamento de taxas e emissão do documento digital.</p>
+</div>
+<div class="service-card">
+  <h3>🔍 Vistoria e Emplacamento</h3>
+  <p>Realização de laudos e vistorias para transferência e primeiro emplacamento.</p>
+</div>
+<div class="service-card">
+  <h3>⚖️ Recursos de Multas</h3>
+  <p>Defesa e indicação de condutor para garantir seus direitos perante o órgão de trânsito.</p>
+</div>
+<div class="service-card">
+  <h3>💰 Consulta e Pagamento de IPVA</h3>
+  <p>Consulta de débitos e opções de pagamento parcelado ou à vista.</p>
+</div>
+<div class="service-card">
+  <h3>🛠️ Serviços Diversos</h3>
+  <p>2ª Via de CRV, Baixa de Gravame, CNH Provisória e outros serviços.</p>
+</div>
+
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 style="color: white;">Quem Somos</h2>
+      <div class="about-content">
+        <p style="color: white; font-weight: bold;"  >O <strong>TIAGO DESPACHANTE</strong> atua há mais de 30 anos no mercado, oferecendo soluções completas e seguras em documentação veicular. Nosso compromisso é com a agilidade e a transparência, garantindo que você resolva todas as pendências do seu veículo com o mínimo de esforço.</p>
+        <p style="color: white; font-weight: bold;" >Somos credenciados e estamos prontos para atender você com excelência.</p>
+      </div>
+    </div>
+  </section>
+<br>
+
+
+<footer style="font-weight: bold;" class="footer">
+  <div class="footer-content container">
+    <p>&copy; Tiago Despachante - 03.444.468/0001-63</p>
+    <p style="font-size: 15px;" >Rua: Euclides da Cunha, 95a, São José do Egito, Imperatriz - MA, 65901-150</p>
+    <p style="font-size: 15px;">Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+  
+<!-- Botão WhatsApp fixo -->
+<a href="https://api.whatsapp.com/send/?phone=5599999773644&text&type=phone_number&app_absent=0" target="_blank" aria-label="Abrir conversa no WhatsApp" class="botao-flutuante whatsapp">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+
+<!-- Botão Instagram fixo -->
+<a href="https://www.instagram.com/tiagodespachanteitz/" target="_blank" aria-label="Abrir perfil no Instagram" class="botao-flutuante instagram">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" />
+</a>
+
+
+</body>
+</html>
